@@ -6,9 +6,15 @@
 <meta name="theme-color" content="#ffffff">
 <meta name="robots" content="noindex">
 <title>מהדורת הבוקר</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="מהדורת הבוקר">
 <style>
 html,body{margin:0;height:100%;background:#fff;overflow:hidden}
-iframe{position:fixed;inset:0;width:100%;height:100%;border:0;display:block}
+iframe{position:fixed;top:env(safe-area-inset-top,0px);left:env(safe-area-inset-left,0px);width:calc(100% - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px));height:calc(100% - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));border:0;display:block}
 </style>
 </head>
 <body>
